@@ -1,0 +1,55 @@
+
+TITLE:
+Reversible Bit Embedding (RBE) Image Processing Project
+
+OBJECTIVE:
+The objective of this project is to hide information inside an image using the Reversible Bit Embedding (RBE) technique, then extract it and apply image processing techniques such as edge detection and dot representation.
+
+TOOLS USED:
+- Python
+- OpenCV (cv2)
+- NumPy
+- Visual Studio Code (VS Code)
+
+PROJECT STEPS:
+
+1. Image Preprocessing:
+   - The original image is converted to grayscale.
+   - This simplifies processing and reduces complexity.
+
+2. Encoding Process (RBE):
+   - The image is flattened into a 1D array.
+   - The Least Significant Bit (LSB) of each pixel is modified to store secret binary data.
+   - This allows embedding data without visibly affecting the image.
+
+3. Decoding Process:
+   - The encoded image is read again.
+   - The LSB of each pixel is extracted to recover hidden data.
+   - The original image structure remains nearly unchanged.
+
+4. Edge Detection:
+   - The Canny Edge Detection algorithm is applied.
+   - This extracts only the boundaries of objects in the image.
+   - The result is a simplified outline of the image.
+
+5. Dot Representation:
+   - The detected edges are converted into a set of discrete points.
+   - Only selected pixels (every few pixels) are kept.
+   - This produces a dotted representation of the image.
+
+RESULTS:
+- encoded.png: Image with hidden data using RBE.
+- decoded.png: Reconstructed grayscale image.
+- edges.png: Image showing only edges (boundaries).
+- dots.png: Image showing edges as discrete points.
+
+CONCLUSION:
+The RBE technique allows reversible data hiding with minimal visual distortion. 
+Combining it with edge detection and dot representation provides additional ways 
+to analyze and visualize the image, making the project more powerful and practical.
+
+FUTURE IMPROVEMENTS:
+- Apply RBE on color images (RGB).
+- Add a graphical user interface (GUI).
+- Improve security using encryption before embedding.
+- Compare RBE with other steganography techniques.
